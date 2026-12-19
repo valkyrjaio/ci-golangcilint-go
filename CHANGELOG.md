@@ -2,7 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
-## [Unreleased](https://github.com/valkyrjaio/ci-golangcilint-go/commits/26.x/compare/v26.0.31...26.x)
+## [Unreleased](https://github.com/valkyrjaio/ci-golangcilint-go/commits/26.x/compare/v26.0.32...26.x)
+
+## [v26.0.32](https://github.com/valkyrjaio/ci-golangcilint-go/commits/26.x/compare/v26.0.31...v26.0.32) - 2026-12-19
+
+* [Workflow] ci: Update .github workflow refs to v26.30.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-golangcilint-go/pull/58
 
 ## [v26.0.31](https://github.com/valkyrjaio/ci-golangcilint-go/commits/26.x/compare/v26.0.30...v26.0.31) - 2026-12-18
 
